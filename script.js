@@ -4,7 +4,7 @@
    Country code + number, digits only, no + or spaces.
    Kuwait example format: 965XXXXXXXX
    While it is empty, the WhatsApp buttons stay switched off. */
-const 96569601044 = "";   // e.g. "965XXXXXXXX"
+const WHATSAPP_NUMBER = "96569601044";   // e.g. "965XXXXXXXX"
 
 /* ---------- Footer year ---------- */
 document.getElementById("year").textContent = new Date().getFullYear();
@@ -38,7 +38,7 @@ window.addEventListener("resize", fitPreviews);
 window.addEventListener("load", fitPreviews);
 
 /* ---------- WhatsApp buttons ---------- */
-const hasWA = /^\d{8,15}$/.test(WHATSAPP_NUMBER);
+const hasWA = /^96569601044$/.test(WHATSAPP_NUMBER);
 const waLink = text => "https://wa.me/" + WHATSAPP_NUMBER + (text ? "?text=" + encodeURIComponent(text) : "");
 
 document.querySelectorAll("[data-contact='whatsapp']").forEach(a => {
